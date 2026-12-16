@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "notice": "",
+  "top": {
+    "title": "Microsoft confirms a self-spreading worm is attacking web servers via the NemesIIS flaw",
+    "status": "Confirmed",
+    "update": true,
+    "summary": "Microsoft says unidentified attackers built a worm (a program that copies itself from machine to machine) that uses the NemesIIS flaw, CVE-2026-142748, to jump between vulnerable Windows web servers. The flaw was already under heavy attack; the worm is the new development.",
+    "source": "The Record",
+    "url": "https://therecord.media/nemesiis-autohunt"
+  },
+  "organizations": [
+    {
+      "title": "Trend Micro partner portal breached through the NemesIIS flaw",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The Japanese security company reported that attackers used the NemesIIS flaw to take login details and personal information from its partner portal. How many people are affected is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/trend-micro-nemesiis-breach"
+    },
+    {
+      "title": "Czech Interior Ministry attack called a systemic failure",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The Czech prime minister said last week's cyberattack on the Interior Ministry exposed years of security failures and could have caused major damage. Details of what was taken are not stated here.",
+      "source": "The Record",
+      "url": "https://therecord.media/czech-republic-cyberattack-babis"
+    },
+    {
+      "title": "Redis engineers' GitHub accounts hijacked",
+      "status": "Reported",
+      "update": false,
+      "summary": "According to The Hacker News, attackers took over two Redis engineers' GitHub accounts and pushed code meant to dump secrets from nine projects, two of which reached a Linux package-signing key. Whether any secret was actually obtained is not known.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "title": "Scottish health board fined over 2024 ransomware attack",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The UK data protection regulator fined a Scottish health board over a 2024 ransomware attack (malware that locks files for ransom) that exposed sensitive records of hundreds of thousands of patients. The fine amount is not stated here.",
+      "source": "The Record",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+    },
+    {
+      "title": "New disk-wiping malware used against an Israeli defence-linked company",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm ESET says a previously unknown wiper, meaning malware that destroys data, called RandReaper was used to make computers at an unnamed Israeli company unusable.",
+      "source": "The Record",
+      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
+    }
+  ],
+  "software": [
+    {
+      "title": "VMware vCenter Server and ONLYOFFICE Workspace flaws exploited",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA added a critical flaw in each product to its list of flaws known to be used in real attacks, after seeing evidence of exploitation.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "title": "SAP NetWeaver maximum-severity flaw under attack",
+      "status": "Reported",
+      "update": false,
+      "summary": "The Hacker News reports attackers are exploiting CVE-2026-120017, a maximum-severity missing-login-check flaw in SAP NetWeaver, to target privileged accounts. SAP released a fix last month.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you run Microsoft web servers (IIS or ASP.NET), VMware vCenter, ONLYOFFICE or SAP NetWeaver",
+      "what": "install the makers' latest security updates now and check for signs of a break-in."
+    },
+    {
+      "who": "If you use Trend Micro's partner portal",
+      "what": "change your password there and anywhere else you reused it."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened. Both web searches ran but returned no items dated inside the window, so none were used."
+}

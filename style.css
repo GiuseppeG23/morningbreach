@@ -1,0 +1,142 @@
+/*
+ * Design values and component styles follow the Helsinki Design System 6.0.9.
+ * Copyright (c) 2023 City of Helsinki, MIT License:
+ * https://github.com/City-of-Helsinki/helsinki-design-system/blob/development/LICENSE
+ *
+ * The City's logo, wave motif and Helsinki Grotesk font are left out on purpose:
+ * this isn't a City of Helsinki site. Arial is the design system's fallback font.
+ */
+
+:root {
+  color-scheme: light;
+
+  --color-white: #ffffff;
+  --color-black-5: #f2f2f2;
+  --color-black-10: #e6e6e6;
+  --color-black-20: #cccccc;
+  --color-black-60: #595959;
+  --color-black-90: #1a1a1a;
+  --color-bus: #0000bf;
+  --color-coat-of-arms: #0072c6;
+  --color-visited: #551a8b;
+  --color-info: #0062b9;
+  --color-info-light: #e5eff8;
+  --color-alert-light: #fff4b4;
+  --color-alert-dark: #c27900;
+
+  --fontsize-body-s: 0.875rem;
+  --fontsize-body-m: 1rem;
+  --fontsize-body-l: 1.125rem;
+  --fontsize-heading-xs: 1.125rem;
+  --fontsize-heading-s: 1.25rem;
+  --fontsize-heading-m: 1.5rem;
+  --fontsize-heading-l: 2rem;
+  --lineheight-m: 1.2;
+  --lineheight-l: 1.5;
+
+  --spacing-3-xs: 0.25rem;
+  --spacing-2-xs: 0.5rem;
+  --spacing-xs: 0.75rem;
+  --spacing-s: 1rem;
+  --spacing-m: 1.5rem;
+  --spacing-l: 2rem;
+  --spacing-2-xl: 3rem;
+  --spacing-4-xl: 4rem;
+
+  --container-width-xl: 75rem;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-white);
+  color: var(--color-black-90);
+  font-family: Arial, sans-serif;
+  font-size: var(--fontsize-body-m);
+  line-height: var(--lineheight-l);
+  overflow-wrap: break-word;
+}
+
+.container {
+  max-width: calc(var(--container-width-xl) + 2 * var(--spacing-m));
+  margin: 0 auto;
+  padding: 0 var(--spacing-m);
+}
+
+p { margin: 0; }
+h1, h2, h3 { margin: 0; line-height: var(--lineheight-m); }
+
+/* Links */
+
+a { color: var(--color-bus); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:visited { color: var(--color-visited); }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--color-coat-of-arms); outline-offset: 2px; }
+main:focus { outline: none; }
+
+.skip-link { position: absolute; left: var(--spacing-s); top: -10rem; padding: var(--spacing-2-xs) var(--spacing-s); background: var(--color-white); }
+.skip-link:focus { top: var(--spacing-2-xs); }
+
+/* Header */
+
+.header { border-bottom: 1px solid var(--color-black-20); padding: var(--spacing-m) 0; }
+.header p { color: var(--color-black-60); }
+.header-title, .header-title:visited { color: var(--color-black-90); font-size: var(--fontsize-heading-m); font-weight: bold; text-decoration: none; }
+.header-title:hover { text-decoration: underline; }
+
+/* Notification */
+
+.notification { padding: var(--spacing-s); border-left: var(--spacing-2-xs) solid; }
+.notification--alert { background: var(--color-alert-light); border-color: var(--color-alert-dark); }
+.notification--info { background: var(--color-info-light); border-color: var(--color-info); }
+.notification-label { font-weight: bold; margin-bottom: var(--spacing-3-xs); }
+.container > .notification { margin-top: var(--spacing-m); }
+
+/* Page layout */
+
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; gap: var(--spacing-4-xl); padding: var(--spacing-2-xl) 0 var(--spacing-4-xl); }
+
+/* Report */
+
+main > h1 { font-size: var(--fontsize-heading-l); margin-bottom: var(--spacing-m); }
+main > h2 { font-size: var(--fontsize-heading-m); margin-top: var(--spacing-2-xl); }
+main > .notification { margin-bottom: var(--spacing-m); }
+
+article { padding: var(--spacing-m) 0; border-bottom: 1px solid var(--color-black-20); }
+article > * + * { margin-top: var(--spacing-xs); }
+article h3 { font-size: var(--fontsize-heading-xs); }
+article p { max-width: 43rem; }
+article.top { border-top: 1px solid var(--color-black-20); }
+article.top h3 { font-size: var(--fontsize-heading-m); }
+article.top .summary { font-size: var(--fontsize-body-l); }
+
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-2-xs) var(--spacing-xs); color: var(--color-black-60); font-size: var(--fontsize-body-s); }
+
+.status-label { padding: 0 var(--spacing-xs); border-radius: 20px; background: var(--color-black-10); color: var(--color-black-90); font-weight: 500; line-height: 32px; }
+.status-label--info { background: var(--color-info); color: var(--color-white); }
+
+.actions { max-width: 43rem; margin: var(--spacing-s) 0 0; padding-left: var(--spacing-m); }
+.actions li + li { margin-top: var(--spacing-2-xs); }
+.source-check { margin-top: var(--spacing-2-xl); color: var(--color-black-60); font-size: var(--fontsize-body-s); }
+
+/* Side navigation */
+
+.side-navigation h2 { font-size: var(--fontsize-heading-s); margin-bottom: var(--spacing-s); }
+.side-navigation ul { list-style: none; margin: 0; padding: 0; }
+.side-navigation a { display: block; padding: var(--spacing-xs) var(--spacing-s); border-left: 4px solid transparent; color: var(--color-black-90); text-decoration: none; }
+.side-navigation a:hover { background: var(--color-black-5); text-decoration: underline; }
+.side-navigation a[aria-current] { background: var(--color-black-5); border-color: var(--color-bus); font-weight: bold; }
+
+/* Footer */
+
+.footer { background: var(--color-black-5); padding: var(--spacing-l) 0; font-size: var(--fontsize-body-s); }
+.footer p { max-width: 43rem; }
+.footer p + p { margin-top: var(--spacing-s); }
+
+@media (max-width: 767.98px) {
+  .container { padding: 0 var(--spacing-s); }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-2-xl); padding: var(--spacing-l) 0 var(--spacing-2-xl); }
+  main > h1 { font-size: var(--fontsize-heading-m); }
+  article.top h3, main > h2 { font-size: var(--fontsize-heading-s); }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="A daily plain-language summary of newly reported hacks, written by an AI agent.">
+  <title>Daily hack summary</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#report">Skip to the report</a>
+
+  <header class="header">
+    <div class="container">
+      <a class="header-title" href="./">Daily hack summary</a>
+      <p>Newly reported hacks in plain language, every morning Singapore time.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="notification notification--alert" aria-label="About this report">
+      <p class="notification-label">Written by AI, not reviewed by a person</p>
+      <p>It can contain mistakes or miss stories. Check the linked source before acting.</p>
+    </section>
+
+    <div class="layout">
+      <main id="report" tabindex="-1" aria-live="polite"><p>Loading the report…</p></main>
+      <nav class="side-navigation" aria-labelledby="archive-title">
+        <h2 id="archive-title">Past reports</h2>
+        <ul id="archive-list"></ul>
+      </nav>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Confirmed</strong> means the victim, product maker or an authority has said so. <strong>Reported</strong> means it comes from researchers or journalists. Claims made only by attackers are left out.</p>
+      <p>Styled with the open-source <a href="https://hds.hel.fi">Helsinki Design System</a>. This site is not run by or connected to the City of Helsinki.</p>
+    </div>
+  </footer>
+  <noscript>This page needs JavaScript to show the report.</noscript>
+</body>
+</html>

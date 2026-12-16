@@ -2,19 +2,19 @@
   "date": "2026-12-17",
   "notice": "",
   "top": {
-    "title": "Microsoft confirms a self-spreading worm is attacking web servers via the NemesIIS flaw",
+    "title": "Self-spreading worm now attacking unpatched Microsoft web servers",
     "status": "Confirmed",
     "update": true,
-    "summary": "Microsoft says unidentified attackers built a worm (a program that copies itself from machine to machine) that uses the NemesIIS flaw, CVE-2026-142748, to jump between vulnerable Windows web servers. The flaw was already under heavy attack; the worm is the new development.",
+    "summary": "Microsoft confirmed a worm (a program that copies itself from machine to machine) is exploiting the NemesIIS flaw, CVE-2026-142748, in Windows web servers. Security firm ESET says it targets servers in 34 countries. Sophos saw activity on over 1,600 servers. Patching alone does not remove an existing infection.",
     "source": "The Record",
     "url": "https://therecord.media/nemesiis-autohunt"
   },
   "organizations": [
     {
-      "title": "Trend Micro partner portal breached through the NemesIIS flaw",
+      "title": "Trend Micro partner portal breached through NemesIIS flaw",
       "status": "Confirmed",
       "update": false,
-      "summary": "The Japanese security company reported that attackers used the NemesIIS flaw to take login details and personal information from its partner portal. How many people are affected is not stated.",
+      "summary": "The Japanese security company says attackers used the NemesIIS flaw to get into one server and steal names, email addresses, usernames and portal passwords. It says no products or services were affected. The number of people affected was not disclosed.",
       "source": "The Record",
       "url": "https://therecord.media/trend-micro-nemesiis-breach"
     },
@@ -22,66 +22,66 @@
       "title": "Czech Interior Ministry attack called a systemic failure",
       "status": "Confirmed",
       "update": true,
-      "summary": "The Czech prime minister said last week's cyberattack on the Interior Ministry exposed years of security failures and could have caused major damage. Details of what was taken are not stated here.",
+      "summary": "The Czech prime minister said the attack, which began through an old account with a password unchanged since 2014, was a systemic failure. Passport and ID services were disrupted, and full recovery may take months. Authorities have not confirmed what data, if any, was stolen.",
       "source": "The Record",
       "url": "https://therecord.media/czech-republic-cyberattack-babis"
-    },
-    {
-      "title": "Redis engineers' GitHub accounts hijacked",
-      "status": "Reported",
-      "update": false,
-      "summary": "According to The Hacker News, attackers took over two Redis engineers' GitHub accounts and pushed code meant to dump secrets from nine projects, two of which reached a Linux package-signing key. Whether any secret was actually obtained is not known.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
     },
     {
       "title": "Scottish health board fined over 2024 ransomware attack",
       "status": "Confirmed",
       "update": true,
-      "summary": "The UK data protection regulator fined a Scottish health board over a 2024 ransomware attack (malware that locks files for ransom) that exposed sensitive records of hundreds of thousands of patients. The fine amount is not stated here.",
+      "summary": "The UK data regulator fined NHS Dumfries and Galloway £102,900 for weak security, including short passwords and no multi-factor login for remote access. The February 2024 attack exposed records of at least 474,741 people. The attack itself is old; the fine is the new development.",
       "source": "The Record",
       "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
     },
     {
-      "title": "New disk-wiping malware used against an Israeli defence-linked company",
+      "title": "Redis engineers' GitHub accounts hijacked",
       "status": "Reported",
       "update": false,
-      "summary": "Security firm ESET says a previously unknown wiper, meaning malware that destroys data, called RandReaper was used to make computers at an unnamed Israeli company unusable.",
-      "source": "The Record",
-      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
+      "summary": "Security firm Aikido says an attacker used two Redis engineers' accounts to run secret-stealing scripts in nine code projects. No tampered Redis release has been found. It is unknown whether the secrets or a Linux package-signing key were actually taken, and Redis has not commented.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
     }
   ],
   "software": [
     {
-      "title": "VMware vCenter Server and ONLYOFFICE Workspace flaws exploited",
+      "title": "VMware vCenter and ONLYOFFICE flaws added to US exploited-flaw list",
       "status": "Confirmed",
       "update": false,
-      "summary": "The US cyber agency CISA added a critical flaw in each product to its list of flaws known to be used in real attacks, after seeing evidence of exploitation.",
+      "summary": "The US cyber agency CISA says flaws in VMware vCenter Server (CVE-2026-123903) and ONLYOFFICE Workspace (CVE-2026-142119) are being used in real attacks. Both were fixed in November 2026. ONLYOFFICE users should be on version 12.9.0 or later.",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
     },
     {
-      "title": "SAP NetWeaver maximum-severity flaw under attack",
+      "title": "SAP NetWeaver flaw rated 10 out of 10 is being exploited",
       "status": "Reported",
       "update": false,
-      "summary": "The Hacker News reports attackers are exploiting CVE-2026-120017, a maximum-severity missing-login-check flaw in SAP NetWeaver, to target privileged accounts. SAP released a fix last month.",
+      "summary": "Security firm Onapsis says attackers can forge a login to impersonate any user, including administrators, on unpatched SAP NetWeaver ABAP systems (CVE-2026-120017). SAP released a fix in November 2026. Onapsis says no public exploit exists.",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
     }
   ],
   "actions": [
     {
-      "who": "If you run Microsoft web servers (IIS or ASP.NET), VMware vCenter, ONLYOFFICE or SAP NetWeaver",
-      "what": "install the makers' latest security updates now and check for signs of a break-in."
+      "who": "If you run Windows web servers (IIS/ASP.NET)",
+      "what": "install Microsoft's latest updates, reboot, replace the servers' machine keys and check for signs of infection, since patching does not remove existing malware."
+    },
+    {
+      "who": "If you manage VMware vCenter, ONLYOFFICE or SAP NetWeaver",
+      "what": "apply the November 2026 fixes and review logs for unexpected admin accounts or logins."
     },
     {
       "who": "If you use Trend Micro's partner portal",
-      "what": "change your password there and anywhere else you reused it."
+      "what": "change any reused passwords and be careful with emails that appear to come from Trend Micro."
+    },
+    {
+      "who": "If you use Redis packages or images",
+      "what": "pin versions released before 14 December and pause automatic upgrades until Redis explains what happened."
     },
     {
       "who": "Everyone else",
       "what": "nothing specific to do today."
     }
   ],
-  "source_check": "All 7 sites opened. Both web searches ran but returned no items dated inside the window, so none were used."
+  "source_check": "All 7 sites opened. 7 of 7 story articles opened. Two web searches ran but returned nothing dated inside the window, so no stories came from them."
 }

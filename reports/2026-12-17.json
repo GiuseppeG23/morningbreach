@@ -2,94 +2,78 @@
   "date": "2026-12-17",
   "notice": "",
   "top": {
-    "title": "Self-spreading worm now attacks Microsoft web servers through the NemesIIS flaw",
+    "title": "Ransomware gangs are hitting thousands of Microsoft web servers through the NemesIIS flaw",
     "status": "Confirmed",
     "update": true,
-    "summary": "Microsoft confirmed a worm (a program that spreads by itself) that uses the NemesIIS flaw (CVE-2026-142748) to jump between unpatched Windows web servers. ESET, which named the worm, says its author may be Chinese-speaking. Sophos saw related attacks on over 1,600 servers at 1,200+ customers between 8 and 13 December, some involving ransomware. Patching alone does not remove an infection already in place.",
+    "summary": "The US cyber agency CISA has marked the NemesIIS flaw (CVE-2026-142748) in Microsoft's IIS web server software as used by ransomware gangs, which lock files and demand payment. Security firm Huntress counts at least 3,700 servers across about 3,300 organizations, mostly small and mid-sized firms. Microsoft earlier confirmed a self-spreading worm uses the flaw.",
     "source": "The Record",
-    "url": "https://therecord.media/nemesiis-autohunt"
+    "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
   },
   "organizations": [
     {
-      "title": "Trend Micro partner portal breached through the NemesIIS flaw",
+      "title": "Redis: hijacked engineer accounts reached a software-signing key area",
       "status": "Confirmed",
       "update": false,
-      "summary": "The security company says attackers stole names, email addresses, usernames and passwords from its partner portal. It says it caught the attack early, saw no logins using the stolen passwords, and has not said how many people were affected.",
-      "source": "The Record",
-      "url": "https://therecord.media/trend-micro-nemesiis-breach"
-    },
-    {
-      "title": "Scottish health board fined over 2024 ransomware attack",
-      "status": "Confirmed",
-      "update": true,
-      "summary": "The UK data regulator fined NHS Dumfries and Galloway £102,900 after hackers stole about 4.7 TB of data in 2024 and published much of it, including children's mental health records. At least 474,741 people were affected. Stolen login details for an account that should not have had remote access were the way in.",
-      "source": "The Record",
-      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
-    },
-    {
-      "title": "Czech Interior Ministry attack blamed on old password and weak logging",
-      "status": "Confirmed",
-      "update": true,
-      "summary": "Czech officials say attackers got in using an account with a 2014 password on a police union's web application. The ministry kept only three months of logs, so it cannot tell what was done. Most public services are back, internal systems may take months, and any data theft is still under investigation.",
-      "source": "The Record",
-      "url": "https://therecord.media/czech-republic-cyberattack-babis"
-    },
-    {
-      "title": "Redis engineers' GitHub accounts hijacked in attack on software build systems",
-      "status": "Reported",
-      "update": false,
-      "summary": "Security firms Aikido and StepSecurity say an attacker used two engineers' accounts to change build scripts in nine Redis projects, aiming to dump secrets, including a key that signs Linux packages. Whether anything was stolen is unresolved, Redis has not commented, and no tampered release has been found. Pin Redis software to versions released before 14 December.",
+      "summary": "Redis confirmed an attacker used two engineers' GitHub accounts to run secret-stealing code in nine code projects. Two attacker workflows reached the area holding the key that signs Redis's Linux packages; whether it was copied is unknown. Redis says 8.4 MB of backups from 26 entry-level customer databases were retrieved and it has found no tampered packages so far.",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
     },
     {
-      "title": "New data-wiping malware RandReaper hit an Israeli defence-linked firm",
-      "status": "Reported",
+      "title": "Julia programming language build systems breached",
+      "status": "Confirmed",
       "update": false,
-      "summary": "ESET says a wiper (malware that destroys data) overwrote disks at an Israeli construction and device maker with defence ties, in an incident from late March 2026. ESET could not tie it to a known group and calls it fairly unsophisticated. How the attackers got in is unknown.",
+      "summary": "The Julia maintainers say attackers stole cloud access keys and package-publishing tokens from their build systems, all since revoked. They found no tampered software. Old Julia versions may now fail signature checks, so they advise moving to the latest releases (1.13.5 or 1.10.14).",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    },
+    {
+      "title": "Omaha and Douglas County (US) offices closed after cyberattack",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "City and county officials confirmed a cyberattack that disrupted phones, printers and computers and closed several county offices and the city impound lot. Emergency services still operate. Restoration could take days or weeks, and the number of people affected is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
     }
   ],
   "software": [
     {
-      "title": "VMware vCenter Server and ONLYOFFICE Workspace flaws added to US exploited list",
+      "title": "Cisco ASA and FTD firewalls: maximum-severity VPN flaw is being exploited",
       "status": "Confirmed",
       "update": false,
-      "summary": "The US cyber agency CISA says attackers are using a login-bypass flaw in VMware vCenter (CVE-2026-123903) and a remote-code flaw in ONLYOFFICE Workspace (CVE-2026-142119). Both were fixed in November, and ONLYOFFICE 12.9.0 or later is patched. Researchers report a vCenter server in Japan was taken over and a hidden admin account left behind.",
+      "summary": "Cisco confirmed attackers are exploiting CVE-2026-131524, a flaw in the VPN feature of its ASA and FTD firewalls that can let an outsider run code without logging in. Fixed versions exist and there is no workaround. Cisco has not said who is attacking or how many organizations were hit.",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
     },
     {
-      "title": "SAP NetWeaver maximum-severity flaw is being exploited",
-      "status": "Reported",
+      "title": "SAP NetWeaver login-bypass flaw exploited against admin accounts",
+      "status": "Confirmed",
       "update": false,
-      "summary": "Security firm Onapsis says attackers began using CVE-2026-120017 in the second week of December. The flaw lets them log in as any user, including powerful administrator accounts, without a password. SAP released a fix in November. The number of affected systems is not stated.",
+      "summary": "Security firm Onapsis says attackers are exploiting CVE-2026-120017 in SAP NetWeaver AS ABAP to bypass login and target powerful accounts. SAP fixed it in November, and CISA has added it to its list of flaws used in attacks. Onapsis advises checking logs for unusual logins by privileged accounts.",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
     }
   ],
   "actions": [
     {
-      "who": "If you manage Windows web servers (IIS or ASP.NET)",
-      "what": "install Microsoft's latest updates, replace the servers' machine keys, and check for signs of a break-in, because patching does not remove malware already there."
+      "who": "If you manage Microsoft IIS web servers",
+      "what": "install Microsoft's fix for NemesIIS right away, and check servers that were unpatched since December 9 for signs of a break-in, because patching does not remove an intruder."
     },
     {
-      "who": "If you manage VMware vCenter, ONLYOFFICE Workspace or SAP NetWeaver",
-      "what": "apply the November fixes now and look for new administrator accounts or unexpected logins."
+      "who": "If you run Cisco ASA or FTD firewalls with VPN enabled",
+      "what": "install the fixed version for your model and review any firewall that was exposed while unpatched."
     },
     {
-      "who": "If you use Trend Micro's partner portal",
-      "what": "change your password there and anywhere you reused it, and be careful with emails pretending to be Trend Micro."
+      "who": "If you manage SAP NetWeaver",
+      "what": "confirm the November fix is installed and review logins by privileged accounts."
     },
     {
-      "who": "If you use Redis packages or container images",
-      "what": "pin them to versions released before 14 December until Redis says its signing key and secrets are safe."
+      "who": "If you use or run Redis or Julia",
+      "what": "follow each project's advice: pin Redis packages to versions released before December 14 and contact Redis Support before changing them, and move Julia to 1.13.5 or 1.10.14."
     },
     {
       "who": "Everyone else",
-      "what": "nothing specific to do today."
+      "what": "nothing specific to do today; keep your devices and apps updated."
     }
   ],
-  "source_check": "All 7 news sites opened. 8 of 8 articles opened. The two web searches worked, but no results showed a publication date inside the window, so none were used."
+  "source_check": "All 7 sites opened (CISA and Krebs lists were only partly read; Krebs had nothing new in the window). 6 of 6 articles opened. Two web searches ran but returned nothing dated inside the window, so none was used."
 }

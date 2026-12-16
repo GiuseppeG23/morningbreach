@@ -1,4 +1,4 @@
-# Daily hack summary
+# Morning Breach
 
 A website with a daily plain-language summary of newly reported hacks. The reports are written by an AI agent and aren't reviewed by a person, so check the linked sources before acting on them.
 

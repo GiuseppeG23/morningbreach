@@ -40,7 +40,7 @@ function story(item, isTop) {
 function showReport(report) {
   const main = document.getElementById("report");
   main.replaceChildren(el("h1", formatDate(report.date, longDate)));
-  document.title = "Hacks reported " + formatDate(report.date, shortDate);
+  document.title = "Morning Breach: " + formatDate(report.date, shortDate);
 
   if (report.notice) main.append(el("p", report.notice, "notification notification--info"));
   if (report.top) main.append(story(report.top, true));

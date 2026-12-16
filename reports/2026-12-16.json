@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-16",
+  "notice": "",
+  "top": {
+    "title": "A self-spreading worm is attacking Microsoft web servers",
+    "status": "Confirmed",
+    "update": true,
+    "summary": "Microsoft confirmed that a worm, a program that spreads by itself, is moving between web servers that haven't been patched. It uses a flaw called NemesIIS (CVE-2026-142748) in Microsoft's web server software.",
+    "source": "The Record",
+    "url": "https://therecord.media/nemesiis-autohunt"
+  },
+  "organizations": [
+    {
+      "title": "Trend Micro",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Attackers used the NemesIIS flaw to steal passwords and personal data from the security company's partner portal. The number of people affected is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/trend-micro-nemesiis-breach"
+    },
+    {
+      "title": "Czech Interior Ministry",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The Czech prime minister called last week's cyberattack on the ministry a systemic failure that could have caused major damage.",
+      "source": "The Record",
+      "url": "https://therecord.media/czech-republic-cyberattack-babis"
+    },
+    {
+      "title": "Redis",
+      "status": "Reported",
+      "update": false,
+      "summary": "Two security firms say an attacker used two engineers' GitHub accounts to try to extract secrets from nine of the software maker's code projects. Whether any were stolen is unresolved, and no tampered release has been reported.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "title": "Israeli company with military ties",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm ESET says new malware called RandReaper was used to make the unnamed company's computers unusable.",
+      "source": "The Record",
+      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
+    }
+  ],
+  "software": [
+    {
+      "title": "VMware vCenter Server and ONLYOFFICE Workspace",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA added a flaw in each product to its list of flaws known to be used in attacks.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "title": "SAP NetWeaver",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm Onapsis says attackers are using a flaw of the highest severity (CVE-2026-120017). SAP released a fix last month.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage any of this software",
+      "what": "install the maker's latest security updates and check for signs of a break-in."
+    },
+    {
+      "who": "If you use Trend Micro's partner portal",
+      "what": "change your password there and anywhere else you used it."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 news sites opened. This is a sample report made for the website preview."
+}

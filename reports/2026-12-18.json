@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "notice": "",
+  "top": {
+    "title": "Alberta government says residents' personal data was accessed in a cyberattack",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Alberta's technology minister confirmed that some personal information of residents was accessed, and more than five million residents were warned. The minister first denied any incident when asked on Monday. The kinds of data exposed and the number of records are not stated; the province says it will contact those affected.",
+    "source": "The Record",
+    "url": "https://therecord.media/canada-alberta-cyberattack-data"
+  },
+  "organizations": [
+    {
+      "title": "US Justice Department emergency alert system",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm Gambit says attackers copied files on 10 December from a system used to alert federal staff, likely including employee phone numbers and texts. The Justice Department says the old system is being retired, is offline and is under investigation. It has not said how many people are affected.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    },
+    {
+      "title": "Julia programming language build systems breached",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "Julia's maintainers say attackers stole secrets such as cloud access keys and publishing tokens from the systems that build the language. They found no tampered downloads, but logs holding IP addresses from the past 30 days may have been copied. They advise moving to the latest releases, 1.13.5 or 1.10.14.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "Cisco firewalls (ASA and FTD) VPN flaw under attack",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Cisco says a maximum-severity flaw (CVE-2026-131524) in its firewall VPN software is being exploited and can let an outsider take full control of a device. A fix has been out since September's updates; there is no workaround, so unpatched devices stay exposed.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "title": "Fortinet FortiWeb flaw used to plant hidden admin accounts",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Attackers are using a login-bypass flaw (CVE-2026-142383) in the FortiWeb web firewall to create backdoor administrator accounts. Researchers at Lava Security saw it, and the US cyber agency CISA lists it as exploited. Updating does not remove accounts already planted.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    },
+    {
+      "title": "Barracuda Email Security Gateway flaw exploited",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Barracuda says a flaw (CVE-2026-151754) that lets outsiders run commands on its email security appliances has been used against a limited number of them. A patch is available and is applied automatically unless auto-patching was turned off. Barracuda has not said how many were hit.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "title": "Drupal website software flaw exploited in the wild",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The Drupal security team says a critical flaw (CVE-2026-154269) in its JSON:API component is being exploited and can expose restricted data to anyone. Fixed versions are available. It is not stated how many sites were attacked.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+      "title": "WeChat for Android flaw tied to spyware maker Candiru",
+      "status": "Reported",
+      "update": false,
+      "summary": "Citizen Lab researchers found an exploit that could run code in WeChat on Android just from a friend request. Tencent fixed it by October. Whether any phone was actually infected is not established; the maker says users need not act, though updating to 8.0.80 or later is advised.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage Cisco ASA/FTD firewalls, FortiWeb, Barracuda email gateways or Drupal sites",
+      "what": "install the maker's latest fixes now, then check for signs of a break-in, since updating does not remove access already gained."
+    },
+    {
+      "who": "If you use WeChat on Android",
+      "what": "update the app to version 8.0.80 or later."
+    },
+    {
+      "who": "If you use the Julia programming language",
+      "what": "move to release 1.13.5 or 1.10.14, as older versions may fail signature checks."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 news sites opened. 8 of 8 articles opened. Two web searches ran but returned nothing dated inside the window, so no story came from them."
+}

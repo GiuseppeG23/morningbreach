@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-19",
+  "notice": "",
+  "top": {
+    "title": "Polish energy firm Orlen hit by ransomware; Tauron probes possible data theft",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Poland's digital affairs minister confirmed ransomware (malware that locks systems for a ransom) at fuel giant Orlen. Card payments at petrol stations and gas trading were disrupted, including 30 stations in Lithuania. Electricity supplier Tauron, with nearly 6 million customers, is investigating a possible theft of customer data; officials see no link between the two so far.",
+    "source": "The Record",
+    "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+  },
+  "organizations": [
+    {
+      "title": "At least 22 UK brands report customer data incidents in 10 days",
+      "status": "Reported",
+      "update": false,
+      "summary": "Retailers, airlines and others warned customers that names, contact details and addresses may have been accessed, often through shared suppliers such as marketing software maker Yotpo. About 575,000 airline passengers were exposed through a payment platform. The article found no evidence of a single coordinated campaign.",
+      "source": "The Record",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+    },
+    {
+      "title": "1Password: fake job interview led to theft of customer account records",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "1Password says malware from a fake recruiter's coding test let an attacker steal a developer's access token and run unreviewed code. Names, emails and account identifiers were taken from its US service. The company says encrypted vaults were not taken; the number of customers affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "title": "UK tax agency HMRC reprimanded over 2023 hack affecting 8.5 million people",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The UK data regulator reprimanded HMRC for leaving a years-old flaw unpatched, which let attackers steal call-centre records (names, addresses, call times) in 2023. HMRC accepts the findings but says it will not tell those affected, judging the data low-risk.",
+      "source": "The Record",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    }
+  ],
+  "software": [
+    {
+      "title": "Mitel MiCollab and MiVoice: eight flaws exploited",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Mitel confirmed attackers are exploiting eight flaws in its business phone and collaboration software, including ones allowing remote code execution without logging in. Fixed versions are out (MiCollab 10.3 HF1 or later). CISA, the US cyber agency, added them to its list of exploited flaws.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "title": "ServiceNow critical flaw exploited before fix",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "ServiceNow says it saw limited exploitation of a critical flaw (CVE-2026-138442) that lets an unauthenticated user run code on its platform. Hosted instances are already fixed; self-hosted customers must apply the patch.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage Mitel MiCollab or MiVoice systems",
+      "what": "upgrade to the fixed versions now and check for unexpected files that may indicate a break-in, as Mitel advises."
+    },
+    {
+      "who": "If you run a self-hosted ServiceNow",
+      "what": "apply ServiceNow's latest patch."
+    },
+    {
+      "who": "If you shop with UK brands or use 1Password",
+      "what": "be wary of unexpected emails or invitations; open the official app or site yourself, and use strong, unique passwords."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened. 6 of 6 articles opened. Two web searches ran but returned nothing dated inside the window, so none were used."
+}

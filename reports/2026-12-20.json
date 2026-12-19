@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-20",
+  "notice": "",
+  "top": {
+    "title": "Hackers are exploiting two flaws in the Acronis Backup plugin for cPanel",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "The US cyber agency CISA and the Canadian Centre for Cyber Security say attackers are using two flaws in Acronis's backup add-on for Linux web hosting control panels (cPanel and WHM). Both let someone with limited access gain higher control of the server. The number of affected servers and the attackers are not stated. Acronis has released fixed versions.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  "organizations": [],
+  "software": [
+    {
+      "title": "Five fake Meta Muse apps on Apple's App Store hijack Facebook accounts",
+      "status": "Reported",
+      "update": false,
+      "summary": "A security researcher found five apps pretending to be Meta's Muse AI tool that captured users' Facebook logins, including after two-factor sign-in. The apps have since been removed from the App Store. The number of victims is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you run web servers with the Acronis Backup plugin for cPanel or WHM",
+      "what": "update to the latest fixed version from Acronis and check Acronis's advisory before following any downgrade advice."
+    },
+    {
+      "who": "If you installed a Meta Muse app from the App Store",
+      "what": "delete it, sign out of your Facebook sessions on a trusted device and change your password."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened, but only 3 items fell in the 24-hour window. 2 of 2 articles opened. Both web searches ran but returned nothing dated in the window, so none was used."
+}

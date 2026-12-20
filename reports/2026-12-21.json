@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "notice": "A quiet day: only one new incident met our standards in the last 24 hours.",
+  "top": {
+    "title": "Nestlé confirms a data breach affecting staff, consumer and partner information",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "The food company said the breach involved information on employees as well as some consumer and partner data. Breach-tracking site Have I Been Pwned added a leaked copy of Nestlé's staff directory (about 1 million accounts, with names, job titles and phone numbers) on 20 December. Reports differ on how much Nestlé itself has confirmed, so treat the total as unverified. (article not opened)",
+    "source": "Malwarebytes",
+    "url": "https://malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data"
+  },
+  "organizations": [],
+  "software": [],
+  "actions": [
+    {
+      "who": "If you work with or buy from Nestlé",
+      "what": "be wary of emails or calls that use your name, job title or phone number, since those details may have leaked."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened. 0 of 1 articles opened (the news site could not be reached). The web searches worked but showed few dated items in the window."
+}

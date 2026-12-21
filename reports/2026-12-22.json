@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "notice": "",
+  "top": {
+    "title": "Quest Diagnostics says hackers stole data of about 2.45 million people",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "The US medical lab company told the stock regulator (SEC) that attackers got into an online system used to order tests and see results. The stolen data includes Social Security numbers, test details and results, health insurance information and contact details. Quest says it will notify people by mail; no hacking group has claimed it.",
+    "source": "The Record",
+    "url": "https://therecord.media/quest-cyberattack-data-sec"
+  },
+  "organizations": [
+    {
+      "title": "Eurostar customers' details exposed via software supplier",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Eurostar says it spotted unauthorised activity on 17 December in an application run by an outside software provider. Names, emails and December booking details may have been exposed; the company says no payment, passport or password data was affected. The number of people affected is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+    },
+    {
+      "title": "Libya's state telecom provider hit, government websites disrupted",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Libyan authorities say an attack over the weekend hit servers of Libya Telecom and Technology, cutting access to several government websites. Teams are working to contain it and restore services. The attacker and whether data was taken are not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+    }
+  ],
+  "software": [
+    {
+      "title": "Ivanti takes its cloud IT help-desk service offline after stolen credentials used",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Ivanti says attackers accessed login details that customers had stored in its cloud service desk product and used some against a handful of customers. A partner security firm saw them used to sign in to customers' Microsoft 365. Ivanti has given no date for the service to return.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+      "title": "Thousands of fake AI coding-helper add-ons spread Windows password stealer",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm JFrog says at least 4,980 fake 'skills' (add-ons for AI coding assistants) on the skills.sh directory try to install a program that steals passwords and other data. Install counts look inflated. JFrog saw no victims yet, and the platforms had not replied.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you use Ivanti's cloud service desk",
+      "what": "change every password, key and token you stored in it, starting with email and Microsoft 365 links, and check sign-in logs from 17 December."
+    },
+    {
+      "who": "If you use Quest Diagnostics or booked with Eurostar",
+      "what": "watch for the company's notice, and be wary of emails or calls that mention your tests or trips."
+    },
+    {
+      "who": "If you install add-ons for AI coding assistants",
+      "what": "only use ones from sources you trust and read what they run before installing."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened, but the Singapore alerts page and the Have I Been Pwned entry (Nestlé, added 20 December) had nothing new in the window. 5 of 5 articles opened. The web searches ran but showed no dated in-window results, so none were used."
+}

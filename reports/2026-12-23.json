@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-23",
+  "notice": "",
+  "top": {
+    "title": "Guitar Center says 4.3 million people had payment card details stolen",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "The US musical instrument retailer told regulators that attackers who got in on 27 November took card numbers, names, addresses and expiry dates (not security codes) of online shoppers from 2015 onward. Oregon officials put the total at 4,372,397 people, and most cards in one state's batch had already expired.",
+    "source": "The Record",
+    "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+  },
+  "organizations": [
+    {
+      "title": "UK Labour Party confirms members' data was accessed",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The party told members that personal data of members and supporters on some digital systems was accessed. It says its main membership and donation systems were not improperly accessed. The number affected and the culprit are not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/uk-labor-party-data-breach"
+    },
+    {
+      "title": "US Postal Service says it contained a hacker intrusion",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "USPS said it found suspicious activity on its servers, investigated and contained it, and sees no sign of a widespread attack. Services are running normally. When it happened and what data was touched are not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+    },
+    {
+      "title": "Web standards body W3C breached through its HTML checker tool",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "W3C says an attacker used a critical flaw in its public HTML validator, stayed in for 32 hours, and copied hashed (scrambled) account passwords, staff mailboxes and source code. It reset every account password. How many accounts are affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "title": "Click (ClickDimensions) goes offline as customer app secrets are abused",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm Huntress says attackers used stored app secrets (access keys) from the marketing platform to reach customers' Microsoft cloud accounts, hitting 18 organisations. Click took its service offline while it investigates.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "Apple fixes iPhone and iPad flaw that may have been used in attacks",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Apple patched CVE-2026-145459 in iOS and iPadOS 27.3.1 and says it is aware of a report that it may have been exploited. Researchers credited include Citizen Lab, which often tracks spyware aimed at specific targets.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "title": "ServiceNow AI Platform flaw added to US list of exploited bugs",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "ServiceNow said it saw limited attacks on CVE-2026-138442, which lets an unauthenticated user run code. Its cloud-hosted systems are already fixed. CISA listed the flaw in its known-exploited catalogue on 22 December.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "title": "Booby-trapped PyMilvus 3.0.6 on PyPI steals developer credentials",
+      "status": "Reported",
+      "update": false,
+      "summary": "Several security firms report the Python package version 3.0.6 was published through the project's own release pipeline with a password stealer and was live about 30 minutes. A bug appears to have stopped it from sending data out. Safe version: 3.0.5.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you bought from Guitar Center online since 2015",
+      "what": "watch your card statements and tell your bank about any charge you don't recognise."
+    },
+    {
+      "who": "If you have a W3C account or use the Nu HTML Checker",
+      "what": "set a new password (and change it anywhere you reused it), or upgrade the checker to 26.12.22 or later."
+    },
+    {
+      "who": "If you use iPhone, iPad or ServiceNow",
+      "what": "install Apple's 27.3.1 update, or have your ServiceNow administrator apply the vendor's fixes."
+    },
+    {
+      "who": "If you use PyMilvus or Click",
+      "what": "make sure PyMilvus is not version 3.0.6 and rotate any credentials it could have seen; Click customers should follow Click's and Huntress's guidance on removing app secrets."
+    }
+  ],
+  "source_check": "All 7 sites opened. 8 of 8 articles opened. The two web searches returned no dated items in the window, so none were used; no Singapore-specific incident was found in the window."
+}

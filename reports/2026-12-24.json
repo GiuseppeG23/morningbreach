@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-24",
+  "notice": "",
+  "top": {
+    "title": "Hackers who stole Ivanti cloud logins added their own keys to Microsoft customer accounts",
+    "status": "Confirmed",
+    "update": true,
+    "summary": "Microsoft and Ivanti say attackers used credentials stolen from Ivanti's cloud help-desk service to get into customers' Microsoft accounts and create their own sign-in keys, so changing the stolen passwords alone may not lock them out. Hundreds of customers reported attempted use, but the number of successful break-ins is not stated.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
+  "organizations": [
+    {
+      "title": "City of Omaha and Douglas County, Nebraska",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "City leaders confirmed a ransomware attack (malware that locks systems for a ransom) that began 13 December, along with theft of data. The INC ransomware gang has threatened to leak the data. Omaha has over 488,000 residents; the number of people whose data was taken is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    },
+    {
+      "title": "Fidelity International (UK) customer data breach",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Fidelity says hackers got customers' names, email addresses, dates of birth and postcodes through a platform used to email customers. Money and investments are said to be safe. The number affected is not stated. It follows similar breaches at Hargreaves Lansdown and AJ Bell.",
+      "source": "The Record",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+    },
+    {
+      "title": "Redis: attacker used stolen credentials to reach company systems",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "Redis says credentials taken in its earlier breach were used for unauthorised access, and it has restricted them. The attacker took 8.4 MB of backups from 26 entry-level customer databases; those owners were told. Redis found no sign its software was tampered with.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    },
+    {
+      "title": "Cegid: cyberattack on French accounting software linked to bank account probing",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Cegid took two bank-connection services offline after an attack detected on 20 December. Online bank Qonto reported low-value test transactions on a very limited number of accounts, and about 22,000 of its business customers cannot sync or pay through the link. Whether any attempt succeeded is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    }
+  ],
+  "software": [
+    {
+      "title": "DarkSword iPhone attack served on nine news sites",
+      "status": "Reported",
+      "update": false,
+      "summary": "Researchers say nine news sites in countries including the UAE and Turkey, among them Khaleej Times, showed Safari users hidden code that steals passwords, messages and crypto wallet data from iPhones on older iOS versions (such as 18.x). The flaws are already patched by Apple, so updating iOS protects you.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+      "title": "WA Sync malware hijacks WhatsApp accounts of Southeast Asian businesses",
+      "status": "Reported",
+      "update": false,
+      "summary": "Acronis researchers say fake business documents sent over WhatsApp install a remote-access tool that copies the WhatsApp Web session, browser cookies and saved passwords. Hijacked accounts then send fake invoices to contacts. Small firms in Asia-Pacific, especially Southeast Asia, are targeted; victim numbers are not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If your organisation uses Ivanti's cloud help-desk service",
+      "what": "review Microsoft Entra apps for keys added since 17 December, replace connected credentials, and keep your sign-in logs now."
+    },
+    {
+      "who": "If you use Redis packages or Redis Cloud",
+      "what": "swap to Redis's new package signing key and turn on multi-factor sign-in for your account."
+    },
+    {
+      "who": "If you use an iPhone",
+      "what": "update to the latest iOS."
+    },
+    {
+      "who": "If you run a small business that uses WhatsApp Web",
+      "what": "do not open unexpected documents, and check computers for remote-access software you did not install."
+    },
+    {
+      "who": "If you are a Fidelity UK customer",
+      "what": "be wary of unexpected emails or calls claiming to be from Fidelity."
+    }
+  ],
+  "source_check": "All 7 sites opened, but the web3isgoinggreat feed had nothing newer than 6 December and the CSA Singapore page nothing newer than 18 December. 7 of 7 articles opened. Both web searches ran but showed no dated items inside the window, so none were used."
+}

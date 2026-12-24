@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-25",
+  "notice": "",
+  "top": {
+    "title": "PaperCut says attackers are exploiting unpatched flaws in its print servers",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "PaperCut, maker of print management software, says attackers are breaking into internet-facing NG/MF servers using flaws that have no fix yet. It says the attacks appear to use AI tools and may be timed for the holiday period. Fixes are due on 28 December (UTC); until then it advises blocking public access. The number of victims is not stated.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
+  "organizations": [
+    {
+      "title": "Card-stealing code found on 300+ payment pages",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm Guardio Labs says attackers hid code on checkout pages, including newspaper sites and government and utility payment portals in eight countries, that copies card details as people pay. Researchers counted over a million requests for the malicious code in 30 days. The firms hit were not all named as confirming it.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "title": "French press card commission (CCIJP) breach",
+      "status": "Reported",
+      "update": false,
+      "summary": "Have I Been Pwned, a site that tracks leaked data, added records of about 84,900 current and former French journalists, including names, contact details, press card numbers and photos. It says a compromised account was used to reach other users' data. (article not opened)",
+      "source": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/api/v3/latestbreach"
+    }
+  ],
+  "software": [
+    {
+      "title": "Trellix HX security appliances",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Trellix and European cyber agencies say three serious flaws in its HX appliances are being exploited, one of which could let an outsider run commands without logging in. Trellix says a small number of customers were hit. It advises applying its updates and keeping the management interface off the internet.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "title": "Quantum CatDV and Movable Type",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA added flaws in both products to its list of flaws known to be used in attacks. Quantum reported attackers creating admin accounts on one customer's CatDV server; fixes are out for both products.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage PaperCut NG/MF, Trellix HX, CatDV or Movable Type",
+      "what": "block public internet access where advised, install the maker's updates (PaperCut's are due 28 December UTC), and check for unknown admin accounts."
+    },
+    {
+      "who": "If you run a website with a payment page",
+      "what": "review every script it loads and treat unexpected live-connection (WebRTC) activity on checkout as an incident."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened; the CSA Singapore page had nothing new in the window. 4 of 5 stories' articles opened (the Have I Been Pwned item came from its data feed). Both web searches ran but showed no items dated in the window."
+}

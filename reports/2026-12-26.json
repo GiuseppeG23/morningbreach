@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "notice": "",
+  "top": {
+    "title": "Coinbase says a bug let attackers take some of its own cash",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Coinbase says a bug in how it credits incoming deposits was exploited and cost it \"a small amount\" of company money. It says customer funds were not affected and the bug is fixed. On-chain analysts put suspicious withdrawals at about US$80-86 million, but Coinbase has not linked those to the bug.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+  },
+  "organizations": [
+    {
+      "title": "Adoptium (Temurin Java) hit after leaked secrets",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Adoptium confirmed an incident in which secrets leaked from its build logs. A compromised bot account briefly pointed a Temurin 17 Linux download link to an outside address for about four minutes on 24 December. Researchers found no changed release files, and Adoptium says it has replaced the affected secrets and taken its API offline.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "Backdoor found in Debian and Ubuntu's anacron scheduler",
+      "status": "Reported",
+      "update": false,
+      "summary": "A Google researcher found hidden code in anacron, a tool that runs scheduled jobs on Linux, that could run a payload with full admin rights when a specially crafted file is present. No attacks using it have been reported. Debian fixed it in 2.3-53.1 and Ubuntu in 2.3-50ubuntu1.1 (CVE-2026-159651).",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "title": "Attacker scans 351,000+ WordPress sites for weak plugins",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm Censys says an attacker used a hijacked Indonesian university firewall to hunt for WordPress sites with vulnerable upload plugins. A remote-control tool (a web shell) was installed on six sites across five organisations. Many scanned sites already ran patched plugins.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you downloaded Temurin JDK 17 for Linux through Adoptium's marketplace on 24 December",
+      "what": "check the file's SHA-256 checksum and signature against the official release before using it."
+    },
+    {
+      "who": "If you run Debian or Ubuntu servers",
+      "what": "update the anacron package to the fixed version."
+    },
+    {
+      "who": "If you run a WordPress site",
+      "what": "keep plugins updated and look for unexpected files in upload folders."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today; Coinbase says customer funds were not affected."
+    }
+  ],
+  "source_check": "All 7 sites opened. 4 of 4 articles opened. Both web searches worked but showed no dated stories inside the window, so none were used."
+}

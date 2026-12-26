@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-27",
+  "notice": "",
+  "top": {
+    "title": "Payments firm Nexi says card data from about 42,000 transactions was stolen",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Italian payments group Nexi says attackers got into its systems and took card transaction data, and in a small number of cases the 3-digit security code (CVV). Nexi detected the access on 10 December and says it has told customers, authorities and the Italian data protection regulator. The stolen data alone should not be enough to finish transactions protected by app or biometric approval.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+  },
+  "organizations": [
+    {
+      "title": "Supré (Australian fashion retailer)",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Supré says a card-stealing script (a skimmer) was on its website checkout page between 10 November and 24 December and has been removed. About 32,000 customers may have had card details taken. Two security firms linked the skimmer to a known criminal group.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
+  ],
+  "software": [],
+  "actions": [
+    {
+      "who": "If you shopped on Supré's website between 10 November and 24 December",
+      "what": "check your card statements for charges you don't recognise and tell your bank if you see any."
+    },
+    {
+      "who": "If you got a notice from Nexi or your bank about this",
+      "what": "watch your transactions closely and report anything suspicious to your card issuer straight away."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened, but only The Hacker News had entries in the window, so it is a quiet day. 2 of 2 articles opened. Both web searches worked but showed nothing new in the window."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28",
+  "notice": "A quiet day: none of the news sources we check published a new hack report in the 24 hours before this run (the newest items were dated 26 December, Singapore time), so there is nothing new to report today.",
+  "top": null,
+  "organizations": [],
+  "software": [],
+  "actions": [
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 news sites opened. 0 of 0 articles opened, as no stories qualified. The web searches worked but found nothing dated inside the 24-hour window."
+}

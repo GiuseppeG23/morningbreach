@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-29",
+  "notice": "",
+  "top": {
+    "title": "Coinbase says a bug let attackers withdraw crypto on Christmas Day",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Coinbase's security chief said attackers exploited a bug in how deposits were processed. Blockchain analysts tracked about $84 million moved to 38 outside wallets, though Coinbase called the loss a small amount of corporate money. Coinbase says customer accounts and funds were not affected, and the bug is fixed.",
+    "source": "The Record",
+    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+  },
+  "organizations": [
+    {
+      "title": "Springer Nature journals knocked offline",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The publisher says it shut down systems after detecting a cyberattack on Christmas Eve. Public access to over 500 journals, including Nature, and the paper-submission portal are down. It says it has no evidence research records were affected and expects phased restoration this week.",
+      "source": "The Record",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    },
+    {
+      "title": "University of Arizona systems offline after cyberattack",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Since December 24 the university has cut access to most systems that use campus logins, including email, and winter classes are delayed. It has not said what kind of attack it was or whether data was stolen. It serves more than 54,000 students.",
+      "source": "The Record",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    },
+    {
+      "title": "Mistral AI: intruder reached some customer coding sandboxes",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Mistral told customers an intruder got into a limited number of its Vibe coding sandboxes (isolated workspaces) on 3 and 4 November. Customer source code, uploaded files and session history may have been exposed. The number of customers affected and how the intruder got in are not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "SonicWall SMA1000 and Movable Type flaws now being exploited",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA added both to its list of flaws known to be used in attacks. The SonicWall flaw lets an outsider bypass login on the management console; the Movable Type flaw may let an outsider run their own code on the site. Use of both in ransomware attacks is unknown.",
+      "source": "CISA",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    },
+    {
+      "title": "Nine booby-trapped AdalFlow releases found on PyPI",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm StepSecurity says nine versions (1.1.5 to 1.1.13) of the AdalFlow Python library, published on 24 December, steal developers' passwords and keys and can survive being uninstalled. How the attackers got publishing access is unknown.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage SonicWall SMA1000 or Movable Type",
+      "what": "follow the vendors' mitigation steps now and check for signs of a break-in."
+    },
+    {
+      "who": "If you installed adalflow after 24 December",
+      "what": "check you did not get versions 1.1.5 to 1.1.13, and if you did, treat that machine as compromised and replace every password and key it could reach."
+    },
+    {
+      "who": "If you used Mistral's Vibe coding sandboxes on 3 or 4 November",
+      "what": "replace any keys or secrets that were in those workspaces and review activity on connected accounts."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened. 6 of 6 news articles opened; the CISA item comes from its official list, which has no article. Both web searches worked, but nothing new in the window turned up from them."
+}

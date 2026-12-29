@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-30",
+  "notice": "",
+  "top": {
+    "title": "Citrix says a hacker stole customer data from its cloud device-management service",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Citrix says an attacker broke into its Endpoint Management cloud service around 24 December through an old software component and copied customer data. Depending on the customer, this may include names, emails, phone numbers, device locations and stored passwords or keys. Citrix says only \"some customers\" were hit and has not given a number.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  "organizations": [
+    {
+      "title": "Google: copies of two Gemini 4 AI models stolen from a test system",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Google and its parent Alphabet say an intruder used a stolen employee credential on 24 and 25 December to copy two Gemini 4 models from a testing environment. Google says it found no sign of tampering or access to customer, user or training data, and is working with law enforcement.",
+      "source": "The Record",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    },
+    {
+      "title": "Wyoming declares a state of emergency after repeated cyberattacks",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "Wyoming's governor declared an emergency after attacks on state websites and systems since 8 December, including one on a financial-system vendor, CGI. Some personal information was taken. Officials describe the latest attacks as AI-assisted. Maryland, Missouri and Kansas have made similar declarations.",
+      "source": "The Record",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
+    {
+      "title": "Ansible Galaxy hacked to try to steal users' GitHub login tokens",
+      "status": "Reported",
+      "update": false,
+      "summary": "Researchers say attackers uploaded booby-trapped packages to Ansible Galaxy, a public library of automation code, that ran on its servers to look up users' GitHub tokens (digital keys that act as logins). No theft has been proven. The site has been offline since Saturday.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "SonicWall SMA 1000, Movable Type and Rocket Terminal Emulator flaws exploited",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA added flaws in these three products to its list of flaws used in real attacks. Six Apart confirmed attacks on Movable Type; SonicWall says it has seen attempts but not confirmed success. Rocket users should update to 10.3.1.5 and change stored mainframe passwords.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    },
+    {
+      "title": "HaloPSA self-hosted servers attacked through an unpatched flaw",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "Halo confirmed limited attacks on self-hosted copies of its service-desk software; hosted versions were patched. Security firm Huntress confirmed at least one victim. Update to 2.250.115 (stable) or 2.264.9 (beta) and check for signs of a break-in, since patching does not remove an intruder.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "title": "PaperCut print software patched after attackers chained several flaws",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "PaperCut says a small number of targeted attacks combined flaws in its NG and MF print management software to run code on internet-facing servers. It released fixes (26.0.8 or 25.0.15) and urges checking every server for compromise, even updated ones. The attackers are not identified.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    },
+    {
+      "title": "Maximum-severity flaw in ByteDance UI-TARS tools exploited, fix not on npm",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm VulnCheck lists a flaw that lets anyone run commands on exposed UI-TARS servers as being exploited. A fix exists on GitHub but was never released to npm, so three npm packages still ship the weakness. Consider removing the software or running it only on the local machine.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage any of this software",
+      "what": "install the maker's latest updates (Halo, PaperCut, Rocket, SonicWall, Movable Type) and check for signs of a break-in, because patching does not remove an intruder."
+    },
+    {
+      "who": "If your organisation uses Citrix Endpoint Management in the cloud",
+      "what": "change every password, key and certificate stored in the service and warn staff to expect phishing that uses their personal details."
+    },
+    {
+      "who": "If you use Ansible Galaxy",
+      "what": "remove the Ansible Galaxy app from your GitHub authorised apps and replace any Galaxy publishing token."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened; the CSA Singapore newest alert was dated 18 December, so it added nothing. 8 of 8 articles opened. Both web searches worked but turned up nothing new in the window; the Singapore healthcare breach reports date from 24-26 December and were left out."
+}

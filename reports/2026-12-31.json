@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "notice": "",
+  "top": {
+    "title": "Singapore hit by a wave of cyberattacks on airports, banks, health and betting firms",
+    "status": "Confirmed",
+    "update": true,
+    "summary": "Organisations confirmed recent attacks: Changi Airport Group (passport data of about 1.7 million passengers), Singapore Pools (nearly 500,000 customers) and Maybank Singapore (about $227,000 in unauthorised transfers). Singapore's Cyber Security Agency has raised its alert level and says many cases stem from basic gaps such as unpatched software and weak access controls.",
+    "source": "The Record",
+    "url": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+  },
+  "organizations": [
+    {
+      "title": "Rhode Island courts shut down by a cyberattack",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The state court system confirmed an attack that began on 27 December took down its website, email and online filing. Court dates in five courts are suspended until 6 January, though emergency matters continue. No group has claimed it and officials have not said whether it is ransomware (malware that locks files for payment).",
+      "source": "The Record",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    },
+    {
+      "title": "Slovakia's Government Office takes services offline after cyberattack",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The office, which supports the prime minister and cabinet, said it took some services offline as a precaution and that essential public services still work normally. Who is behind the attack is not stated, and no figures on data or users affected were given.",
+      "source": "The Record",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office"
+    },
+    {
+      "title": "Apache Software Foundation breached through a public demo",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "An intruder got into some internal systems, backups and stored passwords of the open-source group via a public demo of its Syncope identity software that handed out admin access. The foundation says it does not believe any project's code or releases were affected. It has not said whether data was copied.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+      "title": "Vail Resorts breach exposes about 8.9 million email addresses",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Have I Been Pwned, a breach-notification service, added the ski resort operator's breach on 30 December. Vail confirmed that an unauthorised party accessed part of its systems. Exposed data includes emails, names, birth dates, Epic Pass purchases and partial card data. (article not opened)",
+      "source": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/api/v3/latestbreach"
+    }
+  ],
+  "software": [
+    {
+      "title": "Citrix NetScaler flaw (CVE-2026-19490) being mass-exploited",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firms SOCRadar and Previdian say attackers are scanning for NetScaler devices with an already-patched login bypass. In one scan of 9,337 devices, 94 handed over valid sessions in eight seconds. Citrix released the fix in August 2026.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+      "title": "US agency lists four actively attacked flaws; one behind the W3C breach",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "CISA added flaws in GLPI, CAREL and Nu.Validator to its list of flaws known to be used in attacks. W3C, the web standards body, says the Nu.Validator flaw let attackers into its servers on 19-20 December. Its HTML validator is offline until about January 2027.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "title": "P7 data-stealing malware infects thousands of iPhones",
+      "status": "Reported",
+      "update": false,
+      "summary": "Security firm iVerify says malware spread through fake video sites has infected thousands of iPhones in over 90 countries, including Vietnam, the Philippines and Sri Lanka. It can take keychain, crypto wallet and chat data. Updating iOS is the advised fix.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage Citrix NetScaler, GLPI, CAREL or Apache Syncope systems",
+      "what": "install the latest fixed versions and look for signs of a break-in."
+    },
+    {
+      "who": "If you use an iPhone",
+      "what": "update iOS to the latest version and avoid unfamiliar video or book sites."
+    },
+    {
+      "who": "If you have an Epic Pass or Vail account",
+      "what": "watch for phishing emails and change your password if you reused it elsewhere."
+    },
+    {
+      "who": "If you are a customer of Singapore Pools, Maybank or Changi Airport",
+      "what": "follow any notice you receive and be wary of messages asking for your details."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened. 7 of 8 articles opened (Vail Resorts item based on the Have I Been Pwned feed). Two web searches ran but found nothing new in the window."
+}

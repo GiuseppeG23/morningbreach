@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "notice": "",
+  "top": {
+    "title": "At least 18 European banks restrict online services after a surge in cyberattacks",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Over two weeks, banks in six European countries limited online services, some after breaches and some as a precaution. In Italy, an attack on a shared IT provider blocked online banking for about five million customers until at least 4 January, and its chief says no customer data or money was stolen. Banks in the Netherlands and Malta also confirmed incidents.",
+    "source": "The Record",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+  },
+  "organizations": [
+    {
+      "title": "French government websites taken offline after a wave of intrusions",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "France's tax website is offline until 5 January, and driver's licence applications are paused after a second break-in at the agency that issues IDs. The land registry confirmed an intrusion exposed user account details, and the Interior Ministry suspended its work-phone system after suspicious access to officials' email. Prosecutors are investigating; no suspect is named.",
+      "source": "The Record",
+      "url": "https://therecord.media/france-cyberattacks-website-offline"
+    },
+    {
+      "title": "Brunello Cucinelli receives ransom demand after data theft",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The Italian fashion brand, which disclosed a cyberattack on 16 December, says it received a ransom demand on 30 December. Stolen files likely include customer, job-applicant and investor-subscriber details such as names and delivery addresses; card, bank and login data were reportedly not taken. The number of people affected is not stated.",
+      "source": "The Record",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+    },
+    {
+      "title": "ZeroTier breached through a suspected unknown flaw",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The network-software provider says attackers got into its legacy hosted service between 18 and 22 December, reaching internal systems and limited billing data. It has no evidence that customers' network keys were accessed but cannot rule it out, and advises users to rebuild their networks. The number of users affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+      "title": "Zoho says attackers stole customer records via two staff accounts",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Zoho says attackers tricked their way into two employees' accounts and copied customer records such as contact, subscription, invoice and contract details. It says passwords, payment card data and customers' stored business data were not accessed. The number of customers affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "Trellix HX, PaperCut and VMware vCenter flaws added to US exploited list",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "The US cyber agency CISA listed eight flaws known to be used in attacks. Trellix says its HX Console flaws were used against a small number of customers, and PaperCut reports a small number of attacks. The VMware vCenter flaw was patched on 17 December, and no attack details are reported.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "title": "GitHub rushes a fix for a flaw affecting Actions workflows",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "GitHub's technology chief said it acted quickly on an issue that could let an attacker compromise some Actions (automated build) workflows, and that patching is complete. Actions was briefly disrupted. Whether anyone exploited it is not stated, and GitHub plans a detailed report later.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If you manage Trellix HX, PaperCut or VMware vCenter",
+      "what": "install the vendors' latest security updates and check for signs of a break-in."
+    },
+    {
+      "who": "If you use ZeroTier",
+      "what": "follow its advice to recreate your networks, reset multi-factor sign-in and check for unfamiliar devices."
+    },
+    {
+      "who": "If you use Zoho or buy from Brunello Cucinelli",
+      "what": "be wary of unexpected emails, calls or changed bank details that mention your account or orders, and confirm them through a contact you look up yourself."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 news sites opened. 7 of 7 articles opened. Two web searches ran but returned nothing dated inside the window, so none was used."
+}

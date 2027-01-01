@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-02",
+  "notice": "",
+  "top": {
+    "title": "Foxit says attackers got into its admin console and took customer login settings",
+    "status": "Confirmed",
+    "update": false,
+    "summary": "Foxit said attackers used a flaw that let one customer account reach another's settings, and they took integration credentials. Security firm Huntress saw one address sign in to Foxit apps in 100 customer accounts within 16 minutes on 31 December. Foxit's fix does not cancel stolen credentials, and the number of people affected is not stated.",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
+  "organizations": [
+    {
+      "title": "Zapier",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Zapier says someone used a staff member's account to query its analytics tool between March and July 2026. Customer names, emails, scrambled (hashed) passwords and some support ticket text were exposed. Zapier says customer accounts were not logged into. The number affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+      "title": "Anthropic sent chat titles to a fraud-check vendor",
+      "status": "Confirmed",
+      "update": false,
+      "summary": "Anthropic says it unintentionally shared chat, project and artifact titles with the fraud-prevention vendor Sift for over two years, and some mobile location data in limited cases. Titles can quote prompts word for word. Full conversations were not shared. The number of users affected is not stated.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    }
+  ],
+  "software": [
+    {
+      "title": "HaloPSA flaw \"Halo2Shell\" added to US list of exploited flaws",
+      "status": "Confirmed",
+      "update": true,
+      "summary": "The US cyber agency CISA added the flaw (CVE-2026-160777) to its list of flaws known to be used in attacks and gave US agencies until 3 January to fix it. The maker confirms attacks on some self-hosted copies that have not been updated. It lets an attacker with no login take over admin access.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    }
+  ],
+  "actions": [
+    {
+      "who": "If your company uses Foxit with Microsoft Entra sign-in",
+      "what": "revoke the Foxit app's client secret, pause directory sync, and review sign-in logs for 31 December."
+    },
+    {
+      "who": "If you run your own HaloPSA server",
+      "what": "take it offline, update to the fixed version the maker lists, and turn on multi-factor sign-in for agents."
+    },
+    {
+      "who": "If you put passwords directly into Zapier workflow steps",
+      "what": "treat them as exposed, replace them, and store them in Zapier's standard app connections."
+    },
+    {
+      "who": "Everyone else",
+      "what": "nothing specific to do today."
+    }
+  ],
+  "source_check": "All 7 sites opened, though Have I Been Pwned's newest entry and The Record's newest items fell outside the window. 4 of 4 articles opened. Both web searches ran but returned nothing dated in the window, so none was used."
+}
